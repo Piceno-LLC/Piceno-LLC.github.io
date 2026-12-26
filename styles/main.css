@@ -122,9 +122,10 @@ Footer + Header = 90px total (Dynamically loaded).
      text-align: center;
      margin: ;
 }
-.{
+nav_menu_button.{
      height: 100%;
      display: none;
+     cursor: pointer;
 }
 .Button_Projects_Container{
      display: flex;
