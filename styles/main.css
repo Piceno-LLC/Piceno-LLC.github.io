@@ -122,7 +122,7 @@ Footer + Header = 90px total (Dynamically loaded).
      text-align: center;
      margin: ;
 }
-.nav_menu_button{
+.{
      height: 100%;
      display: none;
 }
@@ -625,6 +625,7 @@ Footer + Header = 90px total (Dynamically loaded).
       /*Mobile Navigation Start*/
       .nav_menu_button{
           display: flex;
+          cursor: pointer;
       }
       #nav_misc{
            display: none;
