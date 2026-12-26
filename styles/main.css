@@ -625,7 +625,6 @@ Footer + Header = 90px total (Dynamically loaded).
       /*Mobile Navigation Start*/
       .nav_menu_button{
           display: flex;
-          cursor: pointer;
       }
       #nav_misc{
            display: none;
