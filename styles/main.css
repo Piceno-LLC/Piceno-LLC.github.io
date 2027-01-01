@@ -669,6 +669,10 @@ Footer + Header = 90px total (Dynamically loaded).
      .Paragraph_Image{
           width: 95%;
      }
+      
+.horizontal_image_container{
+     width: 100%;
+}
       .SubProduct_Logo{
            width: 10%;
       }
