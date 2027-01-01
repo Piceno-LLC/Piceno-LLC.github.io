@@ -368,6 +368,7 @@ Footer + Header = 90px total (Dynamically loaded).
      width: 15%;
      cursor: pointer;
      -webkit-user-drag: none;
+      margin-inline: 5px;
       margin-bottom: 5px;
 }
 .Paragraph_Image{
