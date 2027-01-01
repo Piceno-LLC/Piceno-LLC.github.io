@@ -426,6 +426,8 @@ Footer + Header = 90px total (Dynamically loaded).
       margin-bottom: 5px;
 }
  .Google_Play_Badge{
+     margin-top: 28px;
+     margin-bottom: 28px;
      cursor: pointer;
      height: 84px;
      background-color: rgba(36, 36, 36, 0);
