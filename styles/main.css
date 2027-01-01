@@ -320,7 +320,7 @@ Footer + Header = 90px total (Dynamically loaded).
      justify-content: center;
      align-content: center;
      flex-wrap: wrap;
-     width: 80%;
+     width: 95%;
      margin-bottom: 10px;
 }
 .container_paragraph{
