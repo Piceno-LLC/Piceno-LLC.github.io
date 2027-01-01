@@ -1,2 +1,4 @@
-User-agent: Googlebot-Image
-Disallow: /images/
+User-agent: *
+Disallow: /images/pages/mario/
+
+Sitemap: https://www.piceno.dev/sitemap.xml
